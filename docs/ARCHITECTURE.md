@@ -34,7 +34,7 @@ flowchart TD
     subgraph Artifacts ["4. Output & Deployment"]
         HTML["index.html<br/>(Self-Contained Dashboard)"]
         GitCommit["Git Auto-Commit & Push<br/>(github-actions[bot])"]
-        Pages["GitHub Pages CDN<br/>(news.kabyik.dev)"]
+        Pages["GitHub Pages CDN<br/>(news.kabyik.in)"]
     end
 
     Cron --> Fetch

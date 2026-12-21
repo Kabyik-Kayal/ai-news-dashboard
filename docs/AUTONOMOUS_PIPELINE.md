@@ -11,7 +11,7 @@ The pipeline runs fully autonomously on **GitHub Actions**.
 - **Scheduled Trigger**: Runs automatically every night at **21:00 IST (15:30 UTC)**.
 - **Manual Trigger**: Can be manually launched anytime via GitHub Actions `workflow_dispatch`.
 - **Target Repository**: `Kabyik-Kayal/ai-news-dashboard` (`main` branch).
-- **Production Site**: [news.kabyik.dev](https://news.kabyik.dev) (served via GitHub Pages).
+- **Production Site**: [news.kabyik.in](https://news.kabyik.in) (served via GitHub Pages).
 
 ---
 

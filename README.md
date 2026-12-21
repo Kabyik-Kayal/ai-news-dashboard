@@ -2,7 +2,7 @@
 
 An automated, cloud-native daily news aggregator and dashboard covering developments in **Agents**, **Infra**, **Applied AI**, and **Open-source**.
 
-Live Dashboard: [news.kabyik.dev](https://news.kabyik.dev)
+Live Dashboard: [news.kabyik.in](https://news.kabyik.in)
 
 ---
 
