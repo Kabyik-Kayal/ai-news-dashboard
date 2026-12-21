@@ -357,7 +357,7 @@ def generate_dashboard_html(data):
     animation: duskGlowBreathe 8s ease-in-out infinite;
   }}
 
-  /* Butterflies -- ported from kabyik.dev's own header (js/butterflies.js +
+  /* Butterflies -- ported from kabyik.in's own header (js/butterflies.js +
      css/header.css), CSS-shape based (no images/SVG). Only the JS color
      palette is retuned to fit the dusk theme; the shapes are untouched.
      Fixed to the viewport and stacked above .container so they roam over
@@ -958,7 +958,7 @@ def generate_dashboard_html(data):
 </div>
 
 <!-- Butterflies: real DOM elements roaming above the cards, ported from
-     kabyik.dev's own header (see the <script> below). Kept out of
+     kabyik.in's own header (see the <script> below). Kept out of
      .dusk-backdrop-container so its z-index isn't capped by that
      container's own stacking context. -->
 <div class="butterflies-container"></div>
@@ -1073,7 +1073,7 @@ def generate_dashboard_html(data):
   <footer>
     <div class="footer-copy">&copy; 2026 AI News Dashboard</div>
     <nav class="footer-links" aria-label="Footer navigation">
-      <a href="https://www.kabyik.dev" target="_blank" rel="noopener">About me</a>
+      <a href="https://www.kabyik.in" target="_blank" rel="noopener">About me</a>
       <a href="https://github.com/Kabyik-Kayal/ai-news-dashboard" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </footer>
@@ -1081,7 +1081,7 @@ def generate_dashboard_html(data):
 </div>
 
 <script>
-  // Butterflies -- shapes/wing-flap/colors adapted from kabyik.dev's own
+  // Butterflies -- shapes/wing-flap/colors adapted from kabyik.in's own
   // js/butterflies.js (css/header.css); the flight path is a fresh wander
   // model rather than that source's sine-wave path (which, being tuned for
   // a short header, read as fast/jittery on a full-page container). Each
